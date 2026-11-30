@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Configuration>
+  <Environments>
+    <Environment name="DEV">
+      <Parameters>
+        <Parameter name="WarehouseServer" value="dev-sql.example.invalid" />
+        <Parameter name="WarehouseDatabase" value="DemoWarehouseDev" />
+      </Parameters>
+      <Connections>
+        <Connection name="ProjectAdoConnection" type="ADO.NET" value="Server=dev-sql.example.invalid;Database=DemoWarehouseDev;Integrated Security=True;" sensitive="true" />
+        <Connection name="ProjectOleDbConnection" type="OLE DB" value="Provider=MSOLEDBSQL;Server=dev-sql.example.invalid;Database=DemoWarehouseDev;Integrated Security=SSPI;" sensitive="true" />
+      </Connections>
+      <PackageParameters>
+        <Parameter package="LoadPackage.dtsx" name="BatchLabel" value="DEV-SAMPLE" />
+      </PackageParameters>
+      <PackageConnections>
+        <Connection package="LoadPackage.dtsx" name="PackageAdoConnection" type="ADO.NET" value="Server=dev-sql.example.invalid;Database=DemoWarehouseDev;Integrated Security=True;" sensitive="true" />
+        <Connection package="LoadPackage.dtsx" name="PackageOleDbConnection" type="OLE DB" value="Provider=MSOLEDBSQL;Server=dev-sql.example.invalid;Database=DemoWarehouseDev;Integrated Security=SSPI;" sensitive="true" />
+      </PackageConnections>
+    </Environment>
+    <Environment name="SYST">
+      <Parameters>
+        <Parameter name="WarehouseServer" value="syst-sql.example.invalid" />
+        <Parameter name="WarehouseDatabase" value="DemoWarehouseSyst" />
+      </Parameters>
+      <Connections>
+        <Connection name="ProjectAdoConnection" type="ADO.NET" value="Server=syst-sql.example.invalid;Database=DemoWarehouseSyst;Integrated Security=True;" sensitive="true" />
+        <Connection name="ProjectOleDbConnection" type="OLE DB" value="Provider=MSOLEDBSQL;Server=syst-sql.example.invalid;Database=DemoWarehouseSyst;Integrated Security=SSPI;" sensitive="true" />
+      </Connections>
+      <PackageParameters>
+        <Parameter package="LoadPackage.dtsx" name="BatchLabel" value="SYST-SAMPLE" />
+      </PackageParameters>
+      <PackageConnections>
+        <Connection package="LoadPackage.dtsx" name="PackageAdoConnection" type="ADO.NET" value="Server=syst-sql.example.invalid;Database=DemoWarehouseSyst;Integrated Security=True;" sensitive="true" />
+        <Connection package="LoadPackage.dtsx" name="PackageOleDbConnection" type="OLE DB" value="Provider=MSOLEDBSQL;Server=syst-sql.example.invalid;Database=DemoWarehouseSyst;Integrated Security=SSPI;" sensitive="true" />
+      </PackageConnections>
+    </Environment>
+    <Environment name="UAT">
+      <Parameters>
+        <Parameter name="WarehouseServer" value="uat-sql.example.invalid" />
+        <Parameter name="WarehouseDatabase" value="DemoWarehouseUat" />
+      </Parameters>
+      <Connections>
+        <Connection name="ProjectAdoConnection" type="ADO.NET" value="Server=uat-sql.example.invalid;Database=DemoWarehouseUat;Integrated Security=True;" sensitive="true" />
+        <Connection name="ProjectOleDbConnection" type="OLE DB" value="Provider=MSOLEDBSQL;Server=uat-sql.example.invalid;Database=DemoWarehouseUat;Integrated Security=SSPI;" sensitive="true" />
+      </Connections>
+      <PackageParameters>
+        <Parameter package="LoadPackage.dtsx" name="BatchLabel" value="UAT-SAMPLE" />
+      </PackageParameters>
+      <PackageConnections>
+        <Connection package="LoadPackage.dtsx" name="PackageAdoConnection" type="ADO.NET" value="Server=uat-sql.example.invalid;Database=DemoWarehouseUat;Integrated Security=True;" sensitive="true" />
+        <Connection package="LoadPackage.dtsx" name="PackageOleDbConnection" type="OLE DB" value="Provider=MSOLEDBSQL;Server=uat-sql.example.invalid;Database=DemoWarehouseUat;Integrated Security=SSPI;" sensitive="true" />
+      </PackageConnections>
+    </Environment>
+    <Environment name="PROD">
+      <Parameters>
+        <Parameter name="WarehouseServer" value="prod-sql.example.invalid" />
+        <Parameter name="WarehouseDatabase" value="DemoWarehouseProd" />
+      </Parameters>
+      <Connections>
+        <Connection name="ProjectAdoConnection" type="ADO.NET" value="Server=prod-sql.example.invalid;Database=DemoWarehouseProd;Integrated Security=True;" sensitive="true" />
+        <Connection name="ProjectOleDbConnection" type="OLE DB" value="Provider=MSOLEDBSQL;Server=prod-sql.example.invalid;Database=DemoWarehouseProd;Integrated Security=SSPI;" sensitive="true" />
+      </Connections>
+      <PackageParameters>
+        <Parameter package="LoadPackage.dtsx" name="BatchLabel" value="PROD-SAMPLE" />
+      </PackageParameters>
+      <PackageConnections>
+        <Connection package="LoadPackage.dtsx" name="PackageAdoConnection" type="ADO.NET" value="Server=prod-sql.example.invalid;Database=DemoWarehouseProd;Integrated Security=True;" sensitive="true" />
+        <Connection package="LoadPackage.dtsx" name="PackageOleDbConnection" type="OLE DB" value="Provider=MSOLEDBSQL;Server=prod-sql.example.invalid;Database=DemoWarehouseProd;Integrated Security=SSPI;" sensitive="true" />
+      </PackageConnections>
+    </Environment>
+  </Environments>
+</Configuration>

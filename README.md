@@ -3,6 +3,7 @@ Portfolio of Data Analysis projects, using Python, SQL & Jupyter Notebook.
 
 ## Project portfolio
 
+- [SSIS PowerShell configuration demo](SSIS%20PowerShell%20Configuration%20Demo/README.md) — sanitized, dry-run-first configuration mapping demonstration with Pester tests.
 - [Website availability checker](Website%20Availability%20Checker/README.md) — a sanitized case study and one-shot Python demo with mocked tests.
 - [SQL Server warehouse migration and data quality validation](SQL%20Server%20Warehouse%20Migration%20Validation/README.md) — a case study and reproducible, synthetic reconciliation demo.
 

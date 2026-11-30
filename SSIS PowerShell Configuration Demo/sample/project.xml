@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Fictional SSIS-inspired project configuration model; not a real .dtproj or .ispac. -->
+<DeploymentModel>
+  <Project name="DemoAnalyticsProject">
+    <Parameters>
+      <Parameter name="WarehouseServer" value="design-sql.example.invalid" />
+      <Parameter name="WarehouseDatabase" value="DemoWarehouseDesign" />
+    </Parameters>
+    <Connections>
+      <Connection name="ProjectAdoConnection" type="ADO.NET" value="Server=design-sql.example.invalid;Database=DemoWarehouseDesign;Integrated Security=True;" />
+      <Connection name="ProjectOleDbConnection" type="OLE DB" value="Provider=MSOLEDBSQL;Server=design-sql.example.invalid;Database=DemoWarehouseDesign;Integrated Security=SSPI;" />
+    </Connections>
+    <Packages>
+      <Package name="LoadPackage.dtsx">
+        <Parameters>
+          <Parameter name="BatchLabel" value="DESIGN-SAMPLE" />
+        </Parameters>
+        <Connections>
+          <Connection name="PackageAdoConnection" type="ADO.NET" value="Server=design-sql.example.invalid;Database=DemoWarehouseDesign;Integrated Security=True;" />
+          <Connection name="PackageOleDbConnection" type="OLE DB" value="Provider=MSOLEDBSQL;Server=design-sql.example.invalid;Database=DemoWarehouseDesign;Integrated Security=SSPI;" />
+        </Connections>
+      </Package>
+    </Packages>
+  </Project>
+</DeploymentModel>
