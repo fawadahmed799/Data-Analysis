@@ -9,8 +9,8 @@ Portfolio of Data Analysis projects, using Python, SQL & Jupyter Notebook.
 - [SQL Server warehouse migration and data quality validation](SQL%20Server%20Warehouse%20Migration%20Validation/README.md) — a case study and reproducible, synthetic reconciliation demo.
 
 # Certifications:
-Microsoft Azure Enterprize Data Analyst: https://www.credly.com/earner/earned/badge/19201c4c-1209-4b4c-9b29-191eV4A4d4Y6?`9?` 
+Microsoft Azure Enterprize Data Analyst: https://www.credly.com/earner/earned/badge/19201c4c-1209-4b4c-9b29-191e7fadd448
 
 Microsoft Data Analyst Associate:https://www.credly.com/badges/a84fa95c-c60f-4c5d-9a98-644824726d9a/public_url
 
-Microsoft Azure AI Fundamentals: https://www.credly.com/badges/45ac1ba1-916e-44b9-afbf-8650549b41d7/public_url
+Microsoft Azure AI Fundamentals: https://www.credly.com/badges/45ac1ba1-916e-44b9-afbf-8650549b46fd/public_url
