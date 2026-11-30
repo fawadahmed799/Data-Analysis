@@ -1,0 +1,7 @@
+business_key,status,amount,city
+1001,ACTIVE,120.00,Edmonton
+1002,ACTIVE,250.00,Calgary
+1003,INACTIVE,90.00,Red Deer
+1004,ACTIVE,75.00,Lethbridge
+1005,ACTIVE,42.50,Red Deer
+1006,ACTIVE,60.00,Medicine Hat

@@ -1,0 +1,4 @@
+sequence,business_key,operation,status,amount,city
+1,1004,INSERT,ACTIVE,75.00,Lethbridge
+2,1002,UPDATE,ACTIVE,250.00,Calgary
+3,1007,DELETE,,,
