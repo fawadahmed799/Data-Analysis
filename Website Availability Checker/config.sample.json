@@ -1,0 +1,16 @@
+{
+  "checks": [
+    {
+      "id": "example-home",
+      "category": "Demo",
+      "url": "https://example.com",
+      "timeout_seconds": 5
+    },
+    {
+      "id": "example-status",
+      "category": "Demo",
+      "url": "https://httpbin.org/status/200",
+      "timeout_seconds": 5
+    }
+  ]
+}
